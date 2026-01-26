@@ -111,8 +111,8 @@ st.markdown("リアルタイム天気と競合情報から、**最適な値下�
 st.sidebar.header("設定")
 st.sidebar.markdown("店舗の位置情報")
 # デフォルトは東京駅周辺。自分の店舗の緯度経度に変えてください
-latitude = st.sidebar.number_input("緯度", value=35.6812, format="%.4f")
-longitude = st.sidebar.number_input("経度", value=139.7671, format="%.4f")
+latitude = st.sidebar.number_input("緯度", value=38.26893652208579, format="%.4f")
+longitude = st.sidebar.number_input("経度", value=140.76003530893607, format="%.4f")
 
 st.sidebar.markdown("---")
 st.sidebar.markdown("本日の外部要因")
@@ -168,3 +168,4 @@ if not df_weather.empty:
 
 else:
     st.write("データを取得できませんでした。ネットワーク環境を確認してください。")
+
